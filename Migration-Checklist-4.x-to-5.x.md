@@ -1,4 +1,3 @@
-# Migration Checklist 4.x to 5.x
 ## Configuration
 
 * projectConfig.json rename to projectConfig.js and export data with module.exports = {}
