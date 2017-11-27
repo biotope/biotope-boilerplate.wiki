@@ -18,6 +18,8 @@
 
 ## Template Engine
 * rename /src/index.html to /src/index.hbs and copy new indexr source from repo (or edit file if Indexr was customized)
+* rename all /pages to *.hbs and refactor content to match YAML structure and change partial include to HBS, see https://github.com/frontend-framework/frontend-framework/blob/master/src/pages/01layout.01grid.hbs for a demo
+
 
 ## Scripts
 
