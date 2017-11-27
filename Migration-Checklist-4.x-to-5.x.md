@@ -22,10 +22,25 @@
 * rename /src/index.html to /src/index.hbs and copy new indexr source from repo (or edit file if Indexr was customized)
 * rename all /pages to *.hbs and refactor content to match YAML structure and change partial include to HBS, see https://github.com/frontend-framework/frontend-framework/blob/master/src/pages/01layout.01grid.hbs for a demo
 * rename all HTML files from /layouts, /pages, /components into *.hbs
-* Search & Replace Zetzer to HBS
+
+## Search & Replace 
+
+Order of exceution is critical!!!!! Not done yet. Ask @janrembold
+
+* Search & Replace Zetzer includes to HBS partials (WITH variables)
+```
+REPLACE: \{\{= *ftf\.include\( *"(\.\/)?(.*)\.html"([ ,]*(\{.*\}))? *\) *\}\}
+INTO: {{include "$2" script='$4'}}
+```
+* Search & Replace Zetzer includes to HBS partials (WITHOUT variables)
 ```
 REPLACE: \{\{= *ftf\.include\( *"(\.\/)?(.*)\.html" *\) *\}\}
 INTO: {{> $2 }}
+```
+* Search & Replace Zetzer to HBS expressions
+```
+REPLACE: \{\{ *\= *ftf\.(.*\S) *\}\}
+INTO: 
 ```
 
 ## Scripts
