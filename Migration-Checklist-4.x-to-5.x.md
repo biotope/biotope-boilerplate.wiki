@@ -1,9 +1,13 @@
+## System
+* Update to node.js > 8 (if possible install node version manager like https://github.com/tj/n)
+
 ## Configuration
 
 * projectConfig.json rename to projectConfig.js and export data with module.exports = {}
 * projectConfig.js unnecessary remove " around properties and rename all remaining from double to single quotation
-* package.json "gulp-build-framework"-Pfad anpassen (aktuellste Version setzen!): "build-framework": "https://github.com/frontend-framework/build-framework.git#5.x.x",
 * edit /gulpfile.js (according to https://github.com/frontend-framework/frontend-framework/blob/master/gulpfile.js)
+* package.json "gulp-build-framework"-Pfad anpassen (aktuellste Version setzen!): "build-framework": "https://github.com/frontend-framework/build-framework.git#5.x.x",
+=> /node_modules löschen und `yarn install` ausführen 
 
 ## Folders
 * /app nach /src umbenennen
