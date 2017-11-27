@@ -23,8 +23,6 @@
 * Search & Replace Zetzer to HBS
 ```
 REPLACE: \{\{= *ftf\.include\( *"(\.\/)?(.*)\.html" *\) *\}\}
-```
-```
 INTO: {{> $2 }}
 ```
 
