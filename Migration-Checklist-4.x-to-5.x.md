@@ -27,20 +27,32 @@
 
 Order of exceution is critical!!!!! Not done yet. Ask @janrembold
 
-* Search & Replace Zetzer includes to HBS partials (WITH variables)
+1. Search & Replace Zetzer includes to HBS partials (WITH variables)
 ```
 REPLACE: \{\{= *ftf\.include\( *"(\.\/)?(.*)\.html"([ ,]*(\{.*\}))? *\) *\}\}
-INTO: {{include "$2" script='$4'}}
+INTO: {{include '$2' frontendFrameworkMigration='$4'}}
 ```
-* Search & Replace Zetzer includes to HBS partials (WITHOUT variables)
+2. Remove include helpers with empty variables
+```
+REPLACE: \{\{(.*)frontendFrameworkMigration=\'\'\}\}
+INTO: {{$1}}
+```
+
+***
+
+ALTERNATIVE for 1. and 2. for frameworks with includes without variables
+* Search & Replace Zetzer includes to HBS partials (WITHOUT variables ONLY!!!)
 ```
 REPLACE: \{\{= *ftf\.include\( *"(\.\/)?(.*)\.html" *\) *\}\}
-INTO: {{> $2 }}
+INTO: {{include '$2'}}
 ```
-* Search & Replace Zetzer to HBS expressions
+
+***
+
+3. Search & Replace Zetzer to HBS expressions
 ```
 REPLACE: \{\{ *\= *ftf\.(.*\S) *\}\}
-INTO: 
+INTO: {{ $1 }}
 ```
 
 ## Scripts
