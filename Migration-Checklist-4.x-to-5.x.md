@@ -16,7 +16,9 @@
 * move /components, /layouts, /scaffolding to /src
 
 ## Files
-* change all *.html extensions to *.hbs in /pages, /components, /layouts, /layouts/includes, /pages (Mac Tool: https://mrrsoftware.com/namechanger/) (Windows ???)
+* change all *.html extensions to *.hbs in /src, /pages, /components, /layouts, /layouts/includes, /pages 
+(Mac Renamer: https://mrrsoftware.com/namechanger/) 
+(Windows Renamer: ???)
 
 ## Template Engine
 * rename /src/index.html to /src/index.hbs and copy new indexr source from repo (or edit file if Indexr was customized)
