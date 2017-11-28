@@ -55,13 +55,12 @@ REPLACE: \{\{ *\= *ftf\.(.*\S) *\}\}
 INTO: {{ $1 }}
 ```
 
-4. Search & Replace changed paths like 
+4. Search & Replace changed paths from `{{include '...`
 * "frameworks/" -> "components/framework/"
 * "includes/" -> "layouts/includes/"
-```
-REPLACE: 
-```
+* "../_mock/" -> "_mock/"
 
+This can be done with plain Search&Replace function, no RegEx needed.
 
 ## Handcraft
 * /pages/*.hbs rewrite from Zetzer/JSON to Handlebars/FrontMatter(YAML). See example: https://github.com/frontend-framework/frontend-framework/blob/demo-5.x/src/pages/01layout.01default.hbs 
