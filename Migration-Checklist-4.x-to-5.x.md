@@ -25,7 +25,7 @@
 
 ## Search & Replace 
 
-Order of exceution is critical!!!!! Not done yet. Ask @janrembold
+Order of exceution is critical!!!!! 
 
 1. Search & Replace Zetzer includes to HBS partials (WITH variables)
 ```
@@ -40,7 +40,7 @@ INTO: {{$1}}
 
 ***
 
-ALTERNATIVE for 1. and 2. for frameworks with includes without variables
+Combined alternative for 1. and 2. for frameworks with includes without variables
 * Search & Replace Zetzer includes to HBS partials (WITHOUT variables ONLY!!!)
 ```
 REPLACE: \{\{= *ftf\.include\( *"(\.\/)?(.*)\.html" *\) *\}\}
@@ -55,8 +55,19 @@ REPLACE: \{\{ *\= *ftf\.(.*\S) *\}\}
 INTO: {{ $1 }}
 ```
 
+4. Search & Replace changed paths like 
+* "frameworks/" -> "components/framework/"
+* "includes/" -> "layouts/includes/"
+```
+REPLACE: 
+```
+
+
 ## Handcraft
 * /pages/*.hbs rewrite from Zetzer/JSON to Handlebars/FrontMatter(YAML). See example: https://github.com/frontend-framework/frontend-framework/blob/demo-5.x/src/pages/01layout.01default.hbs 
+* Rewrite partial context expressions like `{{# partial.conditionalResources || ''}}` to `{{conditionalResources}}` (empty default `|| ''` not necessary anymore)
+* Rewrite dynamic includes like `{{= ftf.include(partial.contentMain) }}` to lookup partial `{{> (lookup . 'contentMain') }}`
+
 
 ## Scripts
 
