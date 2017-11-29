@@ -28,7 +28,7 @@
 
 ## Search & Replace 
 
-Order of exceution is critical!!!!! 
+Order of execution is critical!!!!! 
 
 1. Search & Replace Zetzer includes to HBS partials (WITH variables)
 ```
@@ -52,7 +52,11 @@ INTO: {{include '$2'}}
 
 ***
 
-3. Search & Replace Zetzer to HBS expressions
+!!!! WATCH OUT FROM HERE !!!! There might be lots of special elements. You can't blindly replace everything from now on...
+
+***
+
+4. Search & Replace Zetzer to HBS expressions
 ```
 REPLACE: \{\{ *\= *ftf\.(.*\S) *\}\}
 INTO: {{ $1 }}
