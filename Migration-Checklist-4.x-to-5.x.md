@@ -5,6 +5,7 @@
 
 * projectConfig.json rename to projectConfig.js and export data with module.exports = {}
 * projectConfig.js unnecessary remove " around properties and rename all remaining from double to single quotation
+* projectConfig.js change all /app/** paths to use /src
 * edit /gulpfile.js (according to https://github.com/frontend-framework/frontend-framework/blob/master/gulpfile.js)
 * package.json "gulp-build-framework"-Pfad anpassen (aktuellste Version setzen!): "build-framework": "https://github.com/frontend-framework/build-framework.git#5.x.x",
 => /node_modules löschen und `yarn install` ausführen 
