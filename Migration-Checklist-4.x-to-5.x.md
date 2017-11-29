@@ -15,6 +15,7 @@
 * /layout in /layouts umbenennen, /includes nach /layouts kopieren
 * create /src/pages and move all pages (except index.html) there
 * move /components, /layouts, /scaffolding to /src
+* move /src/
 
 ## Files
 * change all *.html extensions to *.hbs in /src, /pages, /components, /layouts, /layouts/includes, /pages 
