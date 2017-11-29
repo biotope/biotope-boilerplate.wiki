@@ -52,22 +52,34 @@ INTO: {{include '$2'}}
 
 ***
 
-!!!! WATCH OUT FROM HERE !!!! There might be lots of special elements. You can't blindly replace everything from now on...
-
-***
-
-4. Search & Replace Zetzer to HBS expressions
-```
-REPLACE: \{\{ *\= *ftf\.(.*\S) *\}\}
-INTO: {{ $1 }}
-```
-
-4. Search & Replace changed paths from `{{include '...`
+3. Search & Replace changed paths from `{{include '...`
 * "frameworks/" -> "components/framework/"
 * "includes/" -> "layouts/includes/"
 * "../_mock/" -> "_mock/"
 
 This can be done with plain Search&Replace function, no RegEx needed.
+
+***
+***
+
+!!!! WATCH OUT FROM HERE !!!! There might be lots of special elements. You can't blindly replace everything from now on...
+
+***
+
+4. Search & Replace Zetzer to HBS expressions with default values
+```
+REPLACE: \{\{= *ftf\. *(.*?) *\|\| *[\'\"](.*)[\'\"] *\}\}
+INTO: {{def $1 '$2'}}
+```
+
+***
+
+5. Search & Replace Zetzer to HBS expressions without default values
+```
+REPLACE: \{\{ *\= *ftf\.(.*\S) *\}\}
+INTO: {{ $1 }}
+```
+
 
 ## Handcraft
 * /pages/*.hbs rewrite from Zetzer/JSON to Handlebars/FrontMatter(YAML). See example: https://github.com/frontend-framework/frontend-framework/blob/demo-5.x/src/pages/01layout.01default.hbs 
