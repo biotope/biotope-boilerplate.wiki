@@ -12,7 +12,7 @@
 
 ## Folders
 * /app nach /src umbenennen
-* /layout nach /layouts umbennen
+* /layout in /layouts umbenennen, /includes nach /layouts kopieren
 * create /src/pages and move all pages (except index.html) there
 * move /components, /layouts, /scaffolding to /src
 
