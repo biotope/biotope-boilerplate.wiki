@@ -18,3 +18,6 @@
 
 ## SSR
 * [Razzle](https://github.com/jaredpalmer/razzle) - Create server-rendered universal JavaScript applications with no configuration
+
+## Testing
+* [Testing Gulp Tasks](https://snugug.com/musings/unit-testing-gulp-tasks/) - Using lazypipes for gulp task testing
