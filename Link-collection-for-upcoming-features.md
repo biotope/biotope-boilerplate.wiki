@@ -21,3 +21,4 @@
 
 ## Testing
 * [Testing Gulp Tasks](https://snugug.com/musings/unit-testing-gulp-tasks/) - Using lazypipes for gulp task testing
+* [BackstopJS](https://github.com/garris/BackstopJS) - Automated visual regression testing
