@@ -22,3 +22,4 @@
 ## Testing
 * [Testing Gulp Tasks](https://snugug.com/musings/unit-testing-gulp-tasks/) - Using lazypipes for gulp task testing
 * [BackstopJS](https://github.com/garris/BackstopJS) - Automated visual regression testing
+=> First tests revealed that chrome headless renders fonts differently between Mac and Windows. Main target is to use it on our Jenkins (running a Linux Server). Here we have two problems: 1. BackstopJS needs manual approval of reference images;  2. Chrome Headless doesn't work easily on server machines
