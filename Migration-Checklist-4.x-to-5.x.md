@@ -20,7 +20,7 @@
 ## Files
 * change all *.html extensions to *.hbs in /src, /pages, /components, /layouts, /layouts/includes, /pages 
 (Mac Renamer: https://mrrsoftware.com/namechanger/) 
-(Windows Renamer: ???)
+(Windows Renamer: https://gist.github.com/alxbenz/b302fa6cb74d241bdf151a1ea091eebc)
 
 ## Template Engine
 * rename /src/index.html to /src/index.hbs and copy new indexr source from repo (or edit file if Indexr was customized)
