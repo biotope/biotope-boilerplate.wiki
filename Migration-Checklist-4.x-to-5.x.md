@@ -90,6 +90,10 @@ INTO: {{ $1 }}
 ## Handcraft
 * /pages/*.hbs rewrite from Zetzer/JSON to Handlebars/FrontMatter(YAML). See example: https://github.com/frontend-framework/frontend-framework/blob/demo-5.x/src/pages/01layout.01default.hbs 
 * Rewrite partial context expressions like `{{# partial.conditionalResources || ''}}` to `{{conditionalResources}}` (empty default `|| ''` not necessary anymore)
+```
+REPLACE: \{\{# partial\.(.*?) \}\}
+INTO: {{ $1 }}
+```
 * Rewrite dynamic includes like `{{= ftf.include(partial.contentMain) }}` to lookup partial `{{> (lookup . 'contentMain') }}`
 * search for "{{?" and rewite to handleabrs {{#if ...}} {{else}} {{/if}}
 
