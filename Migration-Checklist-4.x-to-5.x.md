@@ -97,6 +97,8 @@ INTO: {{ $1 }}
 ```
 * Rewrite dynamic includes like `{{= ftf.include(partial.contentMain) }}` to lookup partial `{{> (lookup . 'contentMain') }}`
 * search for "{{?" and rewite to handleabrs {{#if ...}} {{else}} {{/if}}
+
+* Simple conditionals
 ```
 REPLACE: \{\{\?\s*?(!|)ftf\.(\S*?)\s*?\}\}
 INTO: {{#if $1$2 }}
