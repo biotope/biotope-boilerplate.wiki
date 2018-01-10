@@ -69,7 +69,7 @@ This can be done with plain Search&Replace function, no RegEx needed.
 
 4. Search & Replace Zetzer to HBS expressions with default values
 ```
-REPLACE: \{\{= *ftf\. *(.*?) *\|\| *[\'\"](.*)[\'\"] *\}\}
+REPLACE: \{\{= *ftf\. *(.*?) *\|\| *[\'\"](.*?)[\'\"] *\}\}
 INTO: {{def $1 '$2'}}
 ```
 
