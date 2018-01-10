@@ -78,7 +78,7 @@ INTO: {{def $1 '$2'}}
 
 5. Search & Replace Zetzer to HBS expressions without default values
 ```
-REPLACE: \{\{ *\= *ftf\.(.*\S) *\}\}
+REPLACE: \{\{ *\= *ftf\.(.*?\S) *\}\}
 INTO: {{ $1 }}
 ```
 
