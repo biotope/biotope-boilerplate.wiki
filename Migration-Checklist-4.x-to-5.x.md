@@ -72,6 +72,7 @@ This can be done with plain Search&Replace function, no RegEx needed.
 REPLACE: \{\{= *ftf\. *(.*?) *\|\| *[\'\"](.*?)[\'\"] *\}\}
 INTO: {{def $1 '$2'}}
 ```
+! careful with multiple occurences in one line
 
 ***
 
