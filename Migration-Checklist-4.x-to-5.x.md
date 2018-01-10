@@ -36,6 +36,10 @@ Order of execution is critical!!!!!
 REPLACE: \{\{= *ftf\.include\( *"(\.\/)?(.*)\.html"([ ,]*(\{.*\}))? *\) *\}\}
 INTO: {{include '$2' frontendFrameworkMigration='$4'}}
 ```
+This might be better if there are includes with single quotes (needs verification):
+```
+REPLACE: \{\{= *ftf\.include\( *['"](\.\/)?(.*)\.html['"]([ ,]*(\{.*\}))? *\) *\}\}
+```
 2. Remove include helpers with empty variables
 ```
 REPLACE: \{\{(.*)frontendFrameworkMigration=\'\'\}\}
