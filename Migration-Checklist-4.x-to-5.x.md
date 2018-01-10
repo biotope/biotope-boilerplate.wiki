@@ -108,3 +108,6 @@ INTO: {{else}}
 ## Scripts
 
 ## SASS
+
+## Troubleshooting
+* YAML description can not contain ':'
