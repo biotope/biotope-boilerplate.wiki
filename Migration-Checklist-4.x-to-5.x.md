@@ -111,3 +111,7 @@ INTO: {{else}}
 
 ## Troubleshooting
 * YAML description can not contain ':'
+
+## Noticable differences between 4.x and 5.x
+### passing variables
+BS Templates pass variables automatically downwards. This may lead to some unwanted behaviour. When nesting components like accordions / tabs the variables must be unique. 
