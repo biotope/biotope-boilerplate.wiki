@@ -106,6 +106,21 @@ REPLACE: \{\{ *?\?\? *?\}\}
 INTO: {{else}}
 ```
 
+* resolve frontendFrameworkMigration variables
+Use this regex multiple times until there are no more findings. 
+!!! Careful with commas inside arrays !!!
+```
+frontendFrameworkMigration=["']\{\s*(.*?):\s*(.*?),[\s\r]*(.*?)\}['"]
+$1=$2 frontendFrameworkMigration="{$3}"
+```
+Use this regex when there are no more findings above.
+```
+frontendFrameworkMigration=["']\{\s*(.*?):\s*(.*?)}['"]
+$1 = $2
+```
+!!! HANDLE WITH CARE !!!
+
+
 ## Scripts
 
 ## SASS
