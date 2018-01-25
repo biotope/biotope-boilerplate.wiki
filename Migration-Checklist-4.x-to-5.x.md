@@ -30,7 +30,7 @@
 
 ## Search & Replace 
 
-Order of execution is critical!!!!! 
+Order of execution is critical!!!!! But should be able to be used globally.
 
 1. Search & Replace Zetzer includes to HBS partials (WITH variables)
 ```
@@ -68,7 +68,7 @@ This can be done with plain Search&Replace function, no RegEx needed.
 ***
 ***
 
-!!!! WATCH OUT FROM HERE !!!! There might be lots of special elements. You can't blindly replace everything from now on...
+!!!! WATCH OUT FROM HERE !!!! There might be lots of special elements. You can't blindly replace everything from now on. Check before execution.
 
 ***
 
@@ -89,12 +89,15 @@ INTO: {{ $1 }}
 
 
 ## Handcraft
+!!! USE THIS ONLY ON FILE LEVEL, LOCALLY !!!
+
 * /pages/*.hbs rewrite from Zetzer/JSON to Handlebars/FrontMatter(YAML). See example: https://github.com/frontend-framework/frontend-framework/blob/demo-5.x/src/pages/01layout.01default.hbs 
 * Rewrite partial context expressions like `{{# partial.conditionalResources || ''}}` to `{{conditionalResources}}` (empty default `|| ''` not necessary anymore)
 * Rewrite dynamic includes like `{{= ftf.include(partial.contentMain) }}` to lookup partial `{{> (lookup . 'contentMain') }}`
 * search for "{{?" and rewite to handleabrs {{#if ...}} {{else}} {{/if}}
 
-* Simple conditionals
+* Simple conditionals 
+Only {{?ftf.something }} not complex ones like {{? ftf.something || ftf.somethingElse }}
 ```
 REPLACE: \{\{\?\s*?(!|)ftf\.(\S*?)\s*?\}\}
 INTO: {{#if $1$2 }}
