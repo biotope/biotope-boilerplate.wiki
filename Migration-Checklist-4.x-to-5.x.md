@@ -30,7 +30,7 @@
 
 ## Search & Replace 
 
-Order of execution is critical!!!!! But should be able to be used globally.
+Order of execution is critical!!!!! But should be able to be used globally (strg+shift+R on src folder [windows]).
 
 1. Search & Replace Zetzer includes to HBS partials (WITH variables)
 ```
