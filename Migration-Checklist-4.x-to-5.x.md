@@ -58,7 +58,7 @@ INTO: {{include '$2'}}
 ***
 
 3. Search & Replace changed paths from `{{include '...`
-* "frameworks/" -> "components/framework/"
+* "framework/" -> "components/framework/"
 * "includes/" -> "layouts/includes/"
 * "../_mock/" -> "_mock/"
 
