@@ -15,7 +15,6 @@
 * /layout in /layouts umbenennen, /includes nach /layouts kopieren
 * create /src/pages and move all pages (except index.html) there
 * move /components, /layouts, /scaffolding to /src
-* move /src/
 * delete gulp folder
 
 ## Files
