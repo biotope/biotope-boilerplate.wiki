@@ -1,5 +1,3 @@
-# JSON Schema vs TypeScript Interface
-
 ## Why do we need a schema definition?
 
 - Describe the component templates' data structure for easy backend implementation or automated validation on APIs
