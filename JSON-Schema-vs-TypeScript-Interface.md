@@ -29,7 +29,7 @@ Challenges:
 
 ### TypeScript Interface
 
-
+- https://github.com/lbovet/typson - Convert TypeScript to JSON Schema / Swagger
 
 ### JSON Schema
 
