@@ -80,7 +80,14 @@ INTO: {{def $1 '$2'}}
 
 ***
 
-5. Search & Replace Zetzer to HBS expressions without default values
+5. Search and replace expressions where default value is empty "{{=ftf.cssClass || ''}}"
+
+```
+REPLACE: \{\{= *ftf\. *(.*?) *\|\| *[\'\"](.*?)[\'\"] *\}\}
+INTO: {{ $1 }}
+```
+
+6. Search & Replace Zetzer to HBS expressions without default values
 ```
 REPLACE: \{\{ *\= *ftf\.(.*?\S) *\}\}
 INTO: {{ $1 }}
