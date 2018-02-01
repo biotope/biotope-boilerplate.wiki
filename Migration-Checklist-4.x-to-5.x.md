@@ -77,6 +77,7 @@ REPLACE: \{\{= *ftf\. *(.*?) *\|\| *[\'\"](.*?)[\'\"] *\}\}
 INTO: {{def $1 '$2'}}
 ```
 ! careful with multiple occurences in one line
+Skip expressions where default value is empty "{{=ftf.cssClass || ''}}"
 
 ***
 
