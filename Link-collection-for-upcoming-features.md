@@ -1,5 +1,6 @@
 ## Storage / State Management
 * [Redux](https://redux.js.org/) - State Management
+* [Ducks Modular Redux](https://github.com/erikras/ducks-modular-redux) - Modular Redux pattern
 * [Gordux](https://k94n.com/gordux-js-the-redux-pattern-in-vanilla-js) - Minimalistic Vanilla Redux pattern
 * [State Machines](http://blog.cognitect.com/blog/2017/5/22/restate-your-ui-using-state-machines-to-simplify-user-interface-development) - Article about State Machines
 
