@@ -18,15 +18,12 @@
 * move _icons to /resources and rename it to icons
 * delete gulp folder
 
-## Files
-* change all *.html extensions to *.hbs in /src, /pages, /components, /layouts, /layouts/includes, /pages 
-(Mac Renamer: https://mrrsoftware.com/namechanger/) 
-(Windows Renamer: https://gist.github.com/alxbenz/b302fa6cb74d241bdf151a1ea091eebc)
-
 ## Template Engine
 * rename /src/index.html to /src/index.hbs and copy new indexr source from repo (or edit file if Indexr was customized)
 * rename all /pages to *.hbs and refactor content to match YAML structure and change partial include to HBS, see https://github.com/frontend-framework/frontend-framework/blob/master/src/pages/01layout.01grid.hbs for a demo
-* rename all HTML files from /layouts, /pages, /components into *.hbs
+* rename all HTML files from /src, /layouts, /layouts/includes, /pages, /components into *.hbs
+(Mac Renamer: https://mrrsoftware.com/namechanger/) 
+(Windows Renamer: https://gist.github.com/alxbenz/b302fa6cb74d241bdf151a1ea091eebc)
 
 ## Search & Replace 
 
@@ -35,7 +32,7 @@ Order of execution is critical!!!!! But should be able to be used globally (strg
 1. Search & Replace Zetzer includes to HBS partials (WITH variables)
 ```
 REPLACE: \{\{= *ftf\.include\( *"(\.\/)?(.*)\.html"([ ,]*(\{.*\}))? *\) *\}\}
-INTO: {{include '$2' frontendFrameworkMigration='$4'}}
+INTO: {{bioInclude '$2' frontendFrameworkMigration='$4'}}
 ```
 This might be better if there are includes with single quotes (needs verification):
 ```
@@ -53,7 +50,7 @@ Combined alternative for 1. and 2. for frameworks with includes without variable
 * Search & Replace Zetzer includes to HBS partials (WITHOUT variables ONLY!!!)
 ```
 REPLACE: \{\{= *ftf\.include\( *"(\.\/)?(.*)\.html" *\) *\}\}
-INTO: {{include '$2'}}
+INTO: {{bioInclude '$2'}}
 ```
 
 ***
@@ -75,7 +72,7 @@ This can be done with plain Search&Replace function, no RegEx needed.
 4. Search & Replace Zetzer to HBS expressions with default values
 ```
 REPLACE: \{\{= *ftf\. *(.*?) *\|\| *[\'\"](.*?)[\'\"] *\}\}
-INTO: {{def $1 '$2'}}
+INTO: {{bioDef $1 '$2'}}
 ```
 ! careful with multiple occurences in one line
 Skip expressions where default value is empty "{{=ftf.cssClass || ''}}"
@@ -102,7 +99,7 @@ INTO: {{ $1 }}
 * /pages/*.hbs rewrite from Zetzer/JSON to Handlebars/FrontMatter(YAML). See example: https://github.com/frontend-framework/frontend-framework/blob/demo-5.x/src/pages/01layout.01default.hbs 
 * Rewrite partial context expressions like `{{# partial.conditionalResources || ''}}` to `{{conditionalResources}}` (empty default `|| ''` not necessary anymore)
 * Rewrite dynamic includes like `{{= ftf.include(partial.contentMain) }}` to lookup partial `{{> (lookup . 'contentMain') }}`
-* search for "{{?" and rewite to handleabrs {{#if ...}} {{else}} {{/if}}
+* search for "{{?" and rewite to handlebars {{#if ...}} {{else}} {{/if}}
 
 * Simple conditionals 
 Only {{?ftf.something }} not complex ones like {{? ftf.something || ftf.somethingElse }}
