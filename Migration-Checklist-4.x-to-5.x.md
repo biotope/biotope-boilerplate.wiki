@@ -55,7 +55,7 @@ INTO: {{bioInclude '$2'}}
 
 ***
 
-3. Search & Replace changed paths from `{{include '...`
+3. Search & Replace changed paths from `{{bioInclude '...`
 * "framework/" -> "components/framework/"
 * "includes/" -> "layouts/includes/"
 * "../_mock/" -> "_mock/"
